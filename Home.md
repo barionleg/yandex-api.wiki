@@ -1,1 +1,1 @@
-Welcome to the yandex-api wiki!
+[Welcome to the yandex-api wiki!](https://github.com/barionleg/yandex-api/wiki/Home/)
