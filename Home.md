@@ -2,6 +2,8 @@
 
 https://yandex.ru/maps-api/console?lang=ru
 
+https://brightdata.com/cp/setting/users
+
 https://barionleg.github.io/yandex-api/yandex-scraper-api-output/yandex-scraper-api-result.html?lr=95
 
 <img width="891" height="524" alt="image" src="https://github.com/user-attachments/assets/2be78947-bd96-4f68-9a61-b6f5569f9dd1" />
